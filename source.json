@@ -51,14 +51,21 @@
       "name": "Erosion",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "jailbreakdotparty",
-      "subtitle": "官方版本 0.3.1 · 2026-11-10 UTC",
-      "localizedDescription": "版本公告来自 https://github.com/jailbreakdotparty/Erosion/releases/tag/0.3.1",
+      "subtitle": "官方版本 1.0 · 2026-12-08 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/jailbreakdotparty/Erosion/releases/tag/1.0",
       "iconURL": "https://raw.githubusercontent.com/jailbreakdotparty/Erosion/main/PreviewIcon.png",
-      "version": "0.3.1",
-      "versionDate": "2026-11-10T04:44:50Z",
-      "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa",
-      "size": 2415476,
+      "version": "1.0",
+      "versionDate": "2026-12-08T06:45:34Z",
+      "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+      "size": 2464766,
       "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-08T06:45:34Z",
+          "localizedDescription": "版本公告来自 https://github.com/jailbreakdotparty/Erosion/releases/tag/1.0",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+          "size": 2464766
+        },
         {
           "version": "0.3.1",
           "date": "2026-11-10T04:44:50Z",
@@ -86,13 +93,6 @@
           "localizedDescription": "版本公告来自 https://github.com/jailbreakdotparty/Erosion/releases/tag/0.2",
           "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.2/Erosion_v0.2.ipa",
           "size": 5409999
-        },
-        {
-          "version": "0.1",
-          "date": "2026-08-25T02:03:18Z",
-          "localizedDescription": "版本公告来自 https://github.com/jailbreakdotparty/Erosion/releases/tag/0.1",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.1/Erosion_v0.1.ipa",
-          "size": 1025283
         }
       ]
     },
