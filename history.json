@@ -7,6 +7,42 @@
   "tintColor": "#8E8E93",
   "apps": [
     {
+      "name": "GestaltX (v1.2.3)",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "历史版本 v1.2.3 · 2026-12-22 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/huami1314/GestaltX/releases/tag/v1.2.3",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "version": "1.2.3",
+      "versionDate": "2026-12-22T16:22:43Z",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.3/GestaltX_1.2.3.ipa",
+      "size": 7141221
+    },
+    {
+      "name": "GestaltX (v1.2.0)",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "历史版本 v1.2.0 · 2026-12-22 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/huami1314/GestaltX/releases/tag/v1.2.0",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "version": "1.2.0",
+      "versionDate": "2026-12-22T15:48:17Z",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.4.ipa",
+      "size": 7142403
+    },
+    {
+      "name": "GestaltX (v1.1.1)",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "历史版本 v1.1.1 · 2026-11-13 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "version": "1.1.1",
+      "versionDate": "2026-11-13T16:46:05Z",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794
+    },
+    {
       "name": "GestaltX (v1.0.7)",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
@@ -17,30 +53,6 @@
       "versionDate": "2026-11-12T17:14:29Z",
       "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
       "size": 3563948
-    },
-    {
-      "name": "GestaltX (v1.0.5)",
-      "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huami1314",
-      "subtitle": "历史版本 v1.0.5 · 2026-11-11 UTC",
-      "localizedDescription": "版本公告来自 https://github.com/huami1314/GestaltX/releases/tag/v1.0.5",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "1.0.5",
-      "versionDate": "2026-11-11T03:45:16Z",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
-      "size": 2942882
-    },
-    {
-      "name": "GestaltX (v1.0.4)",
-      "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huami1314",
-      "subtitle": "历史版本 v1.0.4 · 2026-11-10 UTC",
-      "localizedDescription": "版本公告来自 https://github.com/huami1314/GestaltX/releases/tag/v1.0.4",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "1.0.4",
-      "versionDate": "2026-11-10T07:27:47Z",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.4/GestaltX_1.0.4.ipa",
-      "size": 2865180
     },
     {
       "name": "Erosion (0.3.1)",
