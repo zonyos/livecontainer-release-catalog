@@ -103,6 +103,18 @@
       "size": 5409999
     },
     {
+      "name": "Erosion-CN (v1.0.12)",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "历史版本 v1.0.12 · 2026-12-23 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "version": "1.0.12",
+      "versionDate": "2026-12-23T05:14:41Z",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+      "size": 7186804
+    },
+    {
       "name": "Erosion-CN (v1.0.11)",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -137,18 +149,6 @@
       "versionDate": "2026-12-12T13:21:44Z",
       "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
       "size": 7088180
-    },
-    {
-      "name": "Erosion-CN (v1.0.8)",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "subtitle": "历史版本 v1.0.8 · 2026-11-28 UTC",
-      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8",
-      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "version": "1.0.8",
-      "versionDate": "2026-11-28T02:48:12Z",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-      "size": 7081576
     },
     {
       "name": "Asspp (4.2.1)",

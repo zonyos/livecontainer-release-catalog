@@ -107,14 +107,21 @@
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "subtitle": "官方版本 v1.0.12 · 2026-12-23 UTC",
-      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
+      "subtitle": "官方版本 v1.0.13 · 2026-12-23 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "version": "1.0.12",
-      "versionDate": "2026-12-23T05:14:41Z",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-      "size": 7186804,
+      "version": "1.0.13",
+      "versionDate": "2026-12-23T14:54:03Z",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+      "size": 7195573,
       "versions": [
+        {
+          "version": "1.0.13",
+          "date": "2026-12-23T14:54:03Z",
+          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+          "size": 7195573
+        },
         {
           "version": "1.0.12",
           "date": "2026-12-23T05:14:41Z",
@@ -142,13 +149,6 @@
           "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
           "size": 7088180
-        },
-        {
-          "version": "1.0.8",
-          "date": "2026-11-28T02:48:12Z",
-          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576
         }
       ]
     },
