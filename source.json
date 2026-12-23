@@ -107,14 +107,21 @@
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "subtitle": "官方版本 v1.0.11 · 2026-12-16 UTC",
-      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
+      "subtitle": "官方版本 v1.0.12 · 2026-12-23 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "version": "1.0.11",
-      "versionDate": "2026-12-16T03:08:01Z",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-      "size": 7104594,
+      "version": "1.0.12",
+      "versionDate": "2026-12-23T05:14:41Z",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+      "size": 7186804,
       "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T05:14:41Z",
+          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "size": 7186804
+        },
         {
           "version": "1.0.11",
           "date": "2026-12-16T03:08:01Z",
@@ -142,13 +149,6 @@
           "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
           "size": 7081576
-        },
-        {
-          "version": "1.0.7",
-          "date": "2026-11-25T03:13:04Z",
-          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.7",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
-          "size": 6948364
         }
       ]
     },
