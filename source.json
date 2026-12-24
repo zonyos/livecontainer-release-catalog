@@ -107,14 +107,28 @@
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
-      "subtitle": "官方版本 v1.0.13 · 2026-12-23 UTC",
-      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13",
+      "subtitle": "官方版本 v1.0.15 · 2026-12-24 UTC",
+      "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.15",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "version": "1.0.13",
-      "versionDate": "2026-12-23T14:54:03Z",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
-      "size": 7195573,
+      "version": "1.0.15",
+      "versionDate": "2026-12-24T00:21:18Z",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+      "size": 7478267,
       "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-24T00:21:18Z",
+          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.15",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+          "size": 7478267
+        },
+        {
+          "version": "1.0.14",
+          "date": "2026-12-23T23:26:23Z",
+          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.14",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.14/Erosion_v1.0.14_Bilingual.ipa",
+          "size": 7446197
+        },
         {
           "version": "1.0.13",
           "date": "2026-12-23T14:54:03Z",
@@ -135,20 +149,6 @@
           "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
           "size": 7104594
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
-          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "size": 7106333
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-12T13:21:44Z",
-          "localizedDescription": "版本公告来自 https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "size": 7088180
         }
       ]
     },
